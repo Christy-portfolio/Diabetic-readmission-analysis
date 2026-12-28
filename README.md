@@ -82,9 +82,6 @@ These patterns describe the data and do not prove cause.
 
 
 - 'powerbi/ - [Power BI report](powerbi/DIABETES_READMISSION.pbix)
-images/       dashboard screenshots
-docs/         full project documentation
-```
 
 
 ## How to reproduce
