@@ -52,15 +52,6 @@ Nine SQL queries, one for each business question, using GROUP BY, HAVING, window
 ![Executive_Summary](Executive_Summary.png)
 
 
-![Patient_Profile](Patient Profile.png)
-
-
-![Hospital Stay](Hospital Stay.png)
-
-
-![History and Treatment](History and Treatment.png)
-
-
 ## Key findings
 - About 1 in 9 visits (11.39%) ends in a readmission within 30 days.
 - Prior inpatient visits show the strongest pattern: the more earlier admissions, the higher the readmission rate.
