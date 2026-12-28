@@ -52,7 +52,7 @@ Nine SQL queries, one for each business question, using GROUP BY, HAVING, window
 ![Executive_Summary](Executive_Summary.png)
 
 
-![Patient Profile](Patient Profile.png)
+![Patient_Profile](Patient Profile.png)
 
 
 ![Hospital Stay](Hospital Stay.png)
