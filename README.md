@@ -78,7 +78,10 @@ These patterns describe the data and do not prove cause.
 
 ## Repository structure
 ```
-sql/          load, clean and explore scripts (numbered in order)
+'sql/'    ![SQL_Analysis_Script](sql/Diabetic_Readmission_Analysis.sql)
+
+
+
 powerbi/      Power BI report (.pbix)
 images/       dashboard screenshots
 docs/         full project documentation
