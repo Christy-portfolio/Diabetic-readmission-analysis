@@ -81,8 +81,7 @@ These patterns describe the data and do not prove cause.
 - 'sql/' - [View SQL_Analysis_Script](sql/Diabetic_Readmission_Analysis.sql)
 
 
-
-powerbi/      Power BI report (.pbix)
+- 'powerbi/ - [Power BI report](powerbi/DIABETES_READMISSION.pbix)
 images/       dashboard screenshots
 docs/         full project documentation
 ```
