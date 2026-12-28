@@ -85,11 +85,7 @@ These patterns describe the data and do not prove cause.
 
 
 ## How to reproduce
-1. Create the database and import the CSV files.
-2. Run the SQL scripts in numbered order.
-3. Open the Power BI file and refresh.
-````
-
-**Step 2: save it**
-1. Click **Commit changes...** (green button, top right).
-2. Click **Commit changes** again in the box that opens.
+1. Download the dataset 
+2. Create the database and import the CSV files.
+3. Run the SQL scripts in numbered order.
+4. Open the Power BI file report to explore the dashboard.
