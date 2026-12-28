@@ -49,6 +49,7 @@ Nine SQL queries, one for each business question, using GROUP BY, HAVING, window
 - Dashboard numbers were checked against the SQL results.
 
 ## Dashboard
+![Executive_Summary](Executive_Summary.png)
 
 
 
