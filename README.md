@@ -77,8 +77,8 @@ These patterns describe the data and do not prove cause.
 
 
 ## Repository structure
-```
-'sql/'    ![SQL_Analysis_Script](sql/Diabetic_Readmission_Analysis.sql)
+
+- 'sql/' - [View SQL_Analysis_Script](sql/Diabetic_Readmission_Analysis.sql)
 
 
 
