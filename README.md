@@ -18,6 +18,7 @@ This project analyses hospital visits by diabetic patients to find out who is re
 
 ## Dataset
 Diabetes 130-US Hospitals dataset: 101,766 hospital visits and 50 columns  (130 US hospitals, 1999 to 2008), plus a mapping file that explains the coded admission and discharge columns.
+**Dataset Surce:** [View and download the dataset on Kaggle](https://www.kaggle.com/datasets/brandao/diabetes)
 
 ## Tools
 - SQL Server Express and SQL Server Management Studio (T-SQL)
